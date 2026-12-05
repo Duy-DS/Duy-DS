@@ -61,7 +61,7 @@
 | :--- | :--- | :--- |
 | **[VN30 Distributed Data Pipeline](https://github.com/Duy-DS/BigData_PJ)** | Big Data & Quant | Built a 3-layer **Medallion Pipeline** (Spark/HDFS/Docker) processing **43,900+ records** (2020–2025) for VN30 stocks, serving low-latency covariance & return APIs via FastAPI. |
 | **[VN30 Portfolio Optimization](https://github.com/Duy-DS/DataMining_PJ)** | Quantitative Finance | Clustered 30 VN30 equities into 4 behavioral regimes (**Silhouette ~0.39**) and conducted rolling out-of-sample backtesting for **Markowitz Mean-Variance** portfolios. |
-| **GUARDIAN Multi-Agent OS** | Agentic AI & Pricing | Orchestrated 4 specialized AI agents with **Langfuse tracing** & statistical anomaly filtering (>50% price spikes) across **8,400+ SKU records** and 6 e-commerce channels. |
+| **[GUARDIAN Multi-Agent OS](https://github.com/CHIVY2005/P3_TRACK-DETAIL-AND-HOSPILALITY)** | Agentic AI & Pricing | Orchestrated 4 specialized AI agents with **Langfuse tracing** & statistical anomaly filtering (>50% price spikes) across **8,400+ SKU records** and 6 e-commerce channels. |
 | **[Real-Time Drowsiness Detection](https://github.com/Duy-DS/PY_ADV_PJ_GR)** | Computer Vision | Engineered a 7-layer CPU-only pipeline achieving **~50 FPS** (~20 ms latency) and **92.39% Precision** on 1,319 D3S benchmark samples using EAR/MAR & EMA smoothing. |
 | **[Fuzzy Traffic Signal Control](https://github.com/Duy-DS/Fuzzy_Logic-CI_Project)** | Intelligent Control | Designed a Mamdani Fuzzy Logic controller in SUMO/TraCI, boosting intersection throughput by **+80.16% to +162.65%** and cutting wait times by up to **46.88%**. |
 
